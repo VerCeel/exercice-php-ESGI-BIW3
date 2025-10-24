@@ -1,3 +1,7 @@
+<?php
+include 'db.php';
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,9 +11,9 @@
 </head>
 <body>
     signIn
-    <form action="dashboard.php" method="post">
+    <form method="post">
         <input type="email" name="email" placeholder="email">
-        <input type="text" name="name" placeholder="name">
+        <input type="text" name="username" placeholder="username">
         <input type="password" name="password" placeholder="password">
         <input type="submit" value="signIn">
     </form>
